@@ -6,7 +6,7 @@ document page into output/ with embedded resources (CSS, fonts, images).
 
 If a license is available via the GROUPDOCS_LIC_PATH environment variable or
 as a .lic file next to the script, it is applied automatically. Otherwise the
-render runs in evaluation mode — a small number of pages with a watermark.
+render runs in evaluation mode: the first two pages, each with an evaluation notice.
 """
 
 import glob

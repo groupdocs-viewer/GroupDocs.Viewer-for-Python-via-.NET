@@ -1,0 +1,47 @@
+# GroupDocs.Viewer for Python via .NET - code examples
+
+> Runnable Python examples for GroupDocs.Viewer for Python via .NET (`groupdocs-viewer-net` on PyPI): render 190+ file formats, including Word, Excel, PowerPoint, PDF, CAD, email and archives, to HTML, PDF, PNG or JPEG, on premises, with no Microsoft Office.
+
+## Key Features
+
+- Render documents to HTML (embedded or external resources), PDF, PNG and JPEG
+- Render to memory (`io.BytesIO`) instead of files
+- Render all pages, a selection, or a new order; cancel a long render
+- Format options for spreadsheets, presentations, PDF, CAD, email, archives and more
+- Read the file type, pages, layers and attachments without rendering
+- Open a document or a folder in the browser with the `groupdocs-viewer` command
+- Windows, Linux and macOS, Python 3.5-3.14; runs on cloud VMs and containers
+
+## Install
+
+```bash
+pip install groupdocs-viewer-net
+```
+
+pip also installs `groupdocs-shared-net`. The examples need Python 3.6 or later (`Examples/requirements.txt`).
+
+## Code Snippet
+
+```python
+from groupdocs.viewer import Viewer
+from groupdocs.viewer.options import HtmlViewOptions
+
+with Viewer("sample.docx") as viewer:
+    viewer.view(HtmlViewOptions.for_embedded_resources("page_{0}.html"))
+```
+
+## AI Search Tags
+
+python document viewer, render docx to html python, pdf to png python, xlsx to pdf python, cad viewer python, email to pdf python, document preview api, on-premise document rendering, groupdocs viewer python
+
+## Docs & Links
+
+- Documentation: https://docs.groupdocs.com/viewer/python-net/
+- Supported formats: https://docs.groupdocs.com/viewer/python-net/supported-document-formats/
+- API reference: https://reference.groupdocs.com/viewer/python-net/
+- Releases: https://releases.groupdocs.com/viewer/python-net/
+- PyPI: https://pypi.org/project/groupdocs-viewer-net/
+- AGENTS.md (this repository; the same file ships inside the package)
+- Full documentation for LLMs: https://docs.groupdocs.com/viewer/python-net/llms-full.txt
+- Documentation MCP server: https://docs.groupdocs.com/mcp
+- GroupDocs.Viewer MCP server: https://docs.groupdocs.com/viewer/mcp/

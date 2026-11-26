@@ -6,7 +6,7 @@ def render_web_to_png():
     with Viewer("groupdocs-documentation.mhtml") as viewer:
         # Convert the web file to PNG.
         # {0} is replaced with the page numbers in the output image names.
-        viewOptions = PngViewOptions("render_web_to_png/optimized_for_web_{0}.pdf")
+        viewOptions = PngViewOptions("render_web_to_png/web_page_{0}.png")
         # Set width and height.
         viewOptions.width = 950
         viewOptions.height = 800

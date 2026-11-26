@@ -3,7 +3,7 @@ from groupdocs.viewer.options import PdfViewOptions
 
 def render_all_layouts():
     # Load CAD file
-    with Viewer("sample.dwg") as viewer:
+    with Viewer("sample.dxf") as viewer:
         # Convert the document to PDF.
         options = PdfViewOptions("render_all_layouts/all_layouts.pdf")
         # Render the Model and all non-empty paper space layouts. 

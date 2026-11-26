@@ -9,6 +9,7 @@ def adjust_jpeg_quality():
 
         # Specify the JPG image quality.
         pdf_optimization_options = PdfOptimizationOptions()
+        pdf_optimization_options.compress_images = True
         pdf_optimization_options.image_quality = 50
         # Specify pdf_optimization_options object
         viewOptions.pdf_optimization_options = pdf_optimization_options

@@ -7,7 +7,7 @@ def render_specific_archive_folder():
     with Viewer("documents.zip") as viewer:
         # Create an HTML file.
         viewOptions = HtmlViewOptions.for_embedded_resources("render_specific_archive_folder/specific_archive_folder.html")
-        viewOptions.archive_options.folder = "first_folder"
+        viewOptions.archive_options.folder = "Invoices"
         viewer.view(viewOptions)
 
 if __name__ == "__main__":

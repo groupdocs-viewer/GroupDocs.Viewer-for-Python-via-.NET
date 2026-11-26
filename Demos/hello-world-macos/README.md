@@ -29,7 +29,7 @@ source .venv/bin/activate
 Create a `requirements.txt` file with the following content:
 
 ```text
-groupdocs-viewer-net==26.9.0
+groupdocs-viewer-net==26.11.0
 ```
 
 ## 5. Install Dependencies
@@ -53,7 +53,7 @@ document page into output/ with embedded resources (CSS, fonts, images).
 
 If a license is available via the GROUPDOCS_LIC_PATH environment variable or
 as a .lic file next to the script, it is applied automatically. Otherwise the
-render runs in evaluation mode — a small number of pages with a watermark.
+render runs in evaluation mode: the first two pages, each with an evaluation notice.
 """
 
 import glob
@@ -112,7 +112,7 @@ python render_docx_to_html.py
 
 As a result, HTML files (one per page) will be generated under an `output/` directory as `page_1.html`, `page_2.html`, …
 
-> **Evaluation mode**: without a license, the output carries an **Aspose evaluation watermark** and is capped at a small number of pages. To render the full document, supply a valid license file — see the [Licensing and Subscription](https://docs.groupdocs.com/viewer/python-net/getting-started/licensing-and-subscription/) documentation page.
+> **Evaluation mode**: without a license, only the first two pages are rendered, and each carries an **evaluation notice**. To render the full document, supply a valid license file — see the [Licensing and Evaluation](https://docs.groupdocs.com/viewer/python-net/licensing-and-evaluation/) documentation page.
 
 ## 9. Deactivate the Virtual Environment
 

@@ -9,8 +9,12 @@ def get_cad_info():
         # Display information about the CAD file.
         print("File type:", cad_info.file_type)
         print("Pages count:", len(cad_info.pages))
-
-        print("\nView info retrieved successfully.")
+        print("Layers:")
+        for layer in cad_info.layers:
+            print(f"  {layer.name} (visible={layer.visible})")
+        print("Layouts:")
+        for layout in cad_info.layouts:
+            print(f"  {layout.name}")
 
 if __name__ == "__main__":
     get_cad_info()

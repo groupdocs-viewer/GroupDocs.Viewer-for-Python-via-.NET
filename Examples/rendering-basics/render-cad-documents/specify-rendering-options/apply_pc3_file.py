@@ -7,7 +7,7 @@ def apply_pc3_file():
         # Convert the diagram to PDF.
         viewOptions = PdfViewOptions("apply_pc3_file/apply_pc3_file.pdf")
         # Specify a path to the PC3 file.
-        viewOptions.cad_options.pc_3_file = "small_page.pc3"
+        viewOptions.cad_options.pc3_file = "small_page.pc3"
         viewer.view(viewOptions)
 
 if __name__ == "__main__":

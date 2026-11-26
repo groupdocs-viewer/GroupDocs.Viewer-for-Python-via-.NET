@@ -26,7 +26,7 @@ This will:
 * Use the `python:3.13-slim` base image
 * Install `libfontconfig1` + `fontconfig` (font discovery) and `libicu-dev` (globalization); `libgdiplus` is not needed
 * Install the DejaVu and Liberation fonts (Liberation is metric-compatible with Arial, Times New Roman and Courier New)
-* Install the `groupdocs-viewer-net==26.9.0` package
+* Install the `groupdocs-viewer-net==26.11.0` package
 
 ## 2. Run the Docker Container
 
@@ -53,7 +53,7 @@ The `--rm` flag automatically removes the container after it exits, and the `-v`
 
 After the container runs, check the `output` directory. You should find one or more HTML files (one per page) named `page_1.html`, `page_2.html`, etc.
 
-> **Evaluation mode**: without a license, the output carries an **Aspose evaluation watermark** and is capped at a small number of pages. To render the full document, supply a valid license file — see the [Licensing and Subscription](https://docs.groupdocs.com/viewer/python-net/getting-started/licensing-and-subscription/) documentation page.
+> **Evaluation mode**: without a license, only the first two pages are rendered, and each carries an **evaluation notice**. To render the full document, supply a valid license file — see the [Licensing and Evaluation](https://docs.groupdocs.com/viewer/python-net/licensing-and-evaluation/) documentation page.
 
 ## How It Works
 

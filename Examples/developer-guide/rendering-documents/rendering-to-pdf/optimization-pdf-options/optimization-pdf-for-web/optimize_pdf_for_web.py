@@ -4,7 +4,7 @@ from groupdocs.viewer.options import PdfViewOptions, PdfOptimizationOptions
 def optimize_pdf_for_web():
     # Load document
     with Viewer("sample.docx") as viewer:
-        viewOptions = PdfViewOptions("optimize_pdf_for_web/optimized_spreadsheet.pdf")
+        viewOptions = PdfViewOptions("optimize_pdf_for_web/optimized_for_web.pdf")
         viewOptions.pdf_optimization_options = PdfOptimizationOptions()
         viewOptions.pdf_optimization_options.lineriaze = True
 

@@ -7,8 +7,8 @@ def render_outlook_with_filters():
         # Create an HTML file.
         viewOptions = HtmlViewOptions.for_embedded_resources("render_outlook_with_filters/outlook_with_filters.html")
         # Set filters.
-        viewOptions.outlook_options.text_filter = "Viewer"
-        viewOptions.outlook_options.address_filter = "groupdocs.com"
+        viewOptions.outlook_options.text_filter = "invoice"
+        viewOptions.outlook_options.address_filter = "northwindroasters.example"
         viewer.view(viewOptions)
 
 if __name__ == "__main__":

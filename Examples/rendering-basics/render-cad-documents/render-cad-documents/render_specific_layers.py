@@ -9,7 +9,8 @@ def render_specific_layers():
         options = PdfViewOptions("render_specific_layers/specific_layers.pdf")
         # Specify a list of layers to display.
         options.cad_options.layers = [
-            Layer("QUADRANT")
+            Layer("WALLS"),
+            Layer("RACKS")
         ]
         viewer.view(options)
 
